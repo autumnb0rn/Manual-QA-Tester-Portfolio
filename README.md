@@ -38,3 +38,7 @@ My goal is to keep growing in QA and to help teams deliver products that are rel
 - 🔗 LinkedIn: [Anastasija Kairis](www.linkedin.com/in/anastasija-kairis-4082b52b6)
 - 📄 Resume:
 
+## 📂 Projects
+
+- 🚗 [Buggy Cars Rating](./Buggy-Cars-Rating/test-plan.md): manual testing of a web application (test plan, requirements, test cases, defect reports, non-functional defects, API Tests, summary report)
+
