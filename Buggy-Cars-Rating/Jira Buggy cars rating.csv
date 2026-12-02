@@ -1,0 +1,238 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Attachment,Attachment,Custom field (Development),Custom field (Issue color),Custom field (Rank),Custom field (Start date),Team Id,Team Name,Custom field (Vulnerability),Status category,Status category changed
+[Registration] Password shorter than 8 characters (1 character) ,KAN-60,10136,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,Highest,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,16/Nov/26 8:18 PM,25/Nov/26 4:34 PM,25/Nov/26 5:10 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*URL:* [Buggy Cars Rating|https://buggy.justtestit.org/register?utm_source=chatgpt.com]
+
+*STEPS TO REPRODUCE:*
+
+# Open the registration page.
+# Enter the test data into the password field.
+# Fill in the remaining mandatory fields with valid data.
+# Click the ""Register"" button.
+
+*EXPECTED RESULT (with REQ):*
+
+Registration is unsuccessful, and the user sees the validation message ""Password should contain at least 8 characters."" (According to REQ01.2, the password must contain at least 8 characters.)
+
+*ACTUAL RESULT:*
+
+Registration is unsuccessful, but the user sees the following technical error message:
+
+""InvalidParameter: 1 Validation error(s) found - minimum field size of 6, SignupInput.Password""
+
+The error message contains technical implementation details and specifies an incorrect minimum password length of 6 characters instead of 8.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,16/Nov/26 8:35 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_15.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10088,16/Nov/26 8:35 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_16.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10087,{},,0|i000cf:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,16/Nov/26 8:18 PM
+[Car Details Page] The information displayed on the car details page is difficult to read when the page is opened from the overall car list.,KAN-59,10135,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,High,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,16/Nov/26 3:58 PM,25/Nov/26 5:01 PM,25/Nov/26 5:10 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*Device:* iPad Pro 13 *(Chrome DevTools device emulation)*
+
+*URL:* [https://buggy.justtestit.org/|https://buggy.justtestit.org/?utm_source=chatgpt.com]
+
+*STEPS TO REPRODUCE:*
+
+# Open the Buggy Cars Rating website.
+# Open a car's details page from the overall car list.
+
+*EXPECTED RESULT (with REQ):*
+
+The page content should be clearly visible and readable. Text and images should be appropriately sized and adapted to the device's screen resolution.
+
+*ACTUAL RESULT:*
+
+The car details page is difficult to read because the text and image are displayed at an excessively small size. The page layout is not properly adapted to the device's screen size.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,16/Nov/26 4:00 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_43.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10086,,{},,0|i000d3:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,16/Nov/26 3:58 PM
+"[Functionality] In offline mode, when opening a car's details page, the application remains in a loading state instead of displaying a white screen with an appropriate offline error message.",KAN-58,10134,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,Medium,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,16/Nov/26 3:53 PM,25/Nov/26 5:01 PM,25/Nov/26 5:09 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*Device:* iPad Pro 13 (*Chrome DevTools device emulation)*
+
+*URL:* [https://buggy.justtestit.org/|https://buggy.justtestit.org/?utm_source=chatgpt.com]
+
+*STEPS TO REPRODUCE:*
+
+# Disable the internet connection (Offline mode).
+# Attempt to navigate to a selected car's details page.
+
+*EXPECTED RESULT:*
+
+The user should see a clear and informative message indicating that there is no internet connection. The application should not display a blank white page or remain in a continuous loading state.
+
+*ACTUAL RESULT:*
+
+The page remains in a continuous loading state without displaying any content or an appropriate error message informing the user about the lack of an internet connection.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,16/Nov/26 3:59 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_42.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10085,,{},,0|i000d2:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,16/Nov/26 3:53 PM
+[Registration] Registration form remains visible after successful registration and login,KAN-57,10133,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,High,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,16/Nov/26 3:48 PM,25/Nov/26 4:56 PM,25/Nov/26 5:09 PM,,,0,Buggy,"*Browser and version:* Safari (26.6.1)
+
+*Device:* iPhone 15 Pro Max
+
+*URL:* [https://buggy.justtestit.org/|https://buggy.justtestit.org/?utm_source=chatgpt.com]
+
+*STEPS TO REPRODUCE:*
+
+# Register a new user account.
+# Log in to the newly created account.
+
+*EXPECTED RESULT (with REQ):*
+
+According to REQ03.1, the user is redirected to the main voting page, where the available car options are displayed.
+
+*ACTUAL RESULT:*
+
+After successfully logging in, the user still sees the registration form with the message ""Registration is successful"". All registration form fields are empty.
+
+The user is not automatically redirected to the main voting page.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,16/Nov/26 3:59 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;photo_2026-11-16_15-14-51.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10084,,{},,0|i000d1:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,16/Nov/26 3:48 PM
+[Car list] Page switching in the car list ,KAN-45,10121,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,High,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,13/Nov/26 5:50 PM,25/Nov/26 5:23 PM,25/Nov/26 5:25 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*URL:* [https://buggy.justtestit.org/overall|https://buggy.justtestit.org/overall|smart-link] 
+
+*Severity:* Medium (The user may assume that additional pages are available, but no car models are displayed. This may confuse and mislead the user.)
+
+*PRECONDITIONS:*
+
+The user is logged into their account, the overall car list is open, and the current page is 5/5.
+
+*STEPS TO REPRODUCE:*
+
+# Repeatedly click the next-page arrow until page 10 is reached.
+
+*EXPECTED RESULT (with REQ):*
+
+The next-page arrow should be hidden or disabled when the user reaches the last available page (5/5). The user should not be able to navigate beyond page 5. REQ 03.1
+
+*ACTUAL RESULT:*
+
+The user can navigate beyond the maximum available page number. Additional pages are accessible, but no car models are displayed.
+
+*NETWORK EVIDENCE:*
+
+* Request URL: [https://k51qryqov3.execute-api.ap-southeast-2.amazonaws.com/prod/models?page=10|https://k51qryqov3.execute-api.ap-southeast-2.amazonaws.com/prod/models?page=10]
+* Request Method: GET
+* HTTP Status Code: 200
+* *Query Parameter:* {{page=10}}
+* Response: 
+
+{
+
+""totalPages"":5,
+
+""models"":[]
+
+}
+
+
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,13/Nov/26 6:01 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_39.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10072,,{},,0|i000cg:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,13/Nov/26 5:50 PM
+"[Functionality] ""Back button"" on the selected car's page do not returns the user to the general car list",KAN-44,10120,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,High,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,13/Nov/26 4:59 PM,25/Nov/26 4:50 PM,25/Nov/26 5:07 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*URL:*  [https://buggy.justtestit.org/model/ckl2phsabijs71623vk0%7Cckl2phsabijs71623vqg|https://buggy.justtestit.org/model/ckl2phsabijs71623vk0%7Cckl2phsabijs71623vqg|smart-link] 
+
+*Severity:* Low (A workaround is available. The user can refresh the page, after which the overall car list is displayed correctly.)
+
+*PRECONDITIONS:*
+
+The user is logged into their account, and the selected car's details page is open.
+
+*STEPS TO REPRODUCE:*
+
+# Click the ""Back"" button.
+
+*EXPECTED RESULT (with REQ):*
+
+According to REQ03.1, clicking the ""Back"" button should return the user to the overall car list.
+
+*ACTUAL RESULT:*
+
+The user is not returned to the overall car list. Instead, the page is displayed incorrectly, as shown in the attached screenshot.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,13/Nov/26 4:59 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_36.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10071,,{},,0|i000cw:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,13/Nov/26 4:59 PM
+[Registration] Registration with a password shorter than 8 characters (0 characters) Programming code is displayed,KAN-43,10119,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,Highest,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,13/Nov/26 4:32 PM,25/Nov/26 4:30 PM,25/Nov/26 5:07 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*URL:* [Buggy Cars Rating|https://buggy.justtestit.org/register?utm_source=chatgpt.com]
+
+*Test data:* Empty pasword field
+
+*Severity:* Medium (The likelihood of a user leaving the password field empty is low. However, the user should be able to see the password requirements rather than only a message requesting them to fill out the field.)
+
+*STEPS TO REPRODUCE:*
+
+# Leave the password field empty.
+# Fill in the remaining mandatory fields according to the requirements.
+# Click the ""Register"" button.
+
+*EXPECTED RESULT (with REQ):*
+
+Registration is unsuccessful, and the user sees a validation message containing the list of password requirements specified in REQ01.2.
+
+*ACTUAL RESULT:*
+
+The user sees the validation message ""Please fill out this field"", but the password requirements are not displayed.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,13/Nov/26 4:40 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_14.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10067,,{},,0|i000ce:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,13/Nov/26 4:32 PM
+[Registration] Existing Login,KAN-42,10118,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,Medium,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,13/Nov/26 4:30 PM,25/Nov/26 4:47 PM,25/Nov/26 5:06 PM,,,0,Buggy,"*Browser and version:* Google Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+*OS:* Windows 10
+
+*URL:* [https://buggy.justtestit.org/register|https://buggy.justtestit.org/register?utm_source=chatgpt.com]
+
+*Test data:* {{lola123}}
+
+*Severity:* Low (This is a cosmetic defect, as the tested functionality works according to the requirements specified in REQ01.5. However, the error message contains unnecessary technical details.)
+
+*PRECONDITIONS:* A user with the login {{lola123}} is already registered.
+
+*STEPS TO REPRODUCE:*
+
+# Enter the test data into the ""Login"" field.
+# Fill in the remaining mandatory fields according to the requirements.
+# Click the ""Register"" button.
+
+*EXPECTED RESULT (with REQ):*
+
+According to REQ01.5, registration is unsuccessful, and the user sees a clear, user-friendly error message: ""User already exists.""
+
+*ACTUAL RESULT:*
+
+Registration is unsuccessful, but the user sees an error message containing technical implementation details that should not be visible to the end user:
+
+""UsernameExistsException: User already exists""
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,13/Nov/26 4:41 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_10.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10069,13/Nov/26 4:41 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_9.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10068,{},,0|i000ch:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,13/Nov/26 4:30 PM
+[Voting] Cancelling a submitted vote ,KAN-40,10116,Bug,To Do,KAN,QA kursas,software,Gintarė J.,712020:0b5fb455-20bd-49ea-b78c-9869a33f5f77,,Highest,,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,12/Nov/26 8:47 PM,25/Nov/26 4:25 PM,25/Nov/26 5:05 PM,,,0,Buggy,"Browser and version: Chrome Version 156.0.8078.49 (Official Build) (64-bit)
+
+OS: Windows 
+
+URL: [https://buggy.justtestit.org/register|https://buggy.justtestit.org/register|smart-link] 
+
+*Severity:* High (The user is unable to use the website's intended functionality, which may discourage them from using the website in the future.)
+
+*STEPS TO REPRODUCE:*
+
+# Open the selected car's page.
+# Attempt to withdraw the vote.
+# Click the ""Remove"" button.
+
+*EXPECTED RESULT (with REQ):*
+
+According to REQ02.2, the vote should be withdrawn, and the user should be able to vote for the selected car again.
+
+*ACTUAL RESULT:*
+
+The vote withdrawal functionality is missing. The user is unable to withdraw their vote.
+
+*FREQUENCY:* Always (100%).",,Anastasija,712020:1d8024af-c490-41c2-aa00-317cb560359a,,,,,,,,,13/Nov/26 4:47 PM;ug:17582519-5dc5-4f1d-8ed9-cbfd1ebff1af;Screenshot_33.jpg;https://gintaredob.atlassian.net/rest/api/3/attachment/content/10070,,{},,0|i000cb:,,370fd19e-36b4-48c0-aa32-45884e34214c,QA komanda,,To Do,12/Nov/26 8:47 PM
