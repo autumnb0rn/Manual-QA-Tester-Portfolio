@@ -1,0 +1,229 @@
+{
+  "info": {
+    "_postman_id": "38f07d4a-bcdb-4d0d-8b5a-5adee1996c05",
+    "name": "Buggy cars rating (Page switching, voting, delete vote)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "59040175",
+    "_collection_link": "https://go.postman.co/collection/59040175-38f07d4a-bcdb-4d0d-8b5a-5adee1996c05?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Open page 4 (Positive)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const data = pm.response.json();",
+              "const list = Array.isArray(data) ? data : data.models;",
+              "const car = list.find(m => m.name === \"Giulietta\");",
+              "pm.collectionVariables.set(\"carId\", encodeURIComponent(car.id));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}4",
+          "host": [
+            "{{url}}4"
+          ]
+        },
+        "description": "This is not a defect, as we receive the correct response from the server."
+      },
+      "response": []
+    },
+    {
+      "name": "Open page 5 (Positive)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}5",
+          "host": [
+            "{{url}}5"
+          ]
+        },
+        "description": "This is not a defect, as we receive the correct response from the server."
+      },
+      "response": []
+    },
+    {
+      "name": "Open page 10 (Negative)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}10",
+          "host": [
+            "{{url}}10"
+          ]
+        },
+        "description": "This is a defect because the user should not be able to navigate to page 10 when only five pages are available.\n\nThe server should not return a `200 OK` status code for a request that exceeds the valid page range, assuming the API is required to reject out-of-range page requests."
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.collectionVariables.set(\"token\", pm.response.json().access_token);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "password"
+            },
+            {
+              "key": "username",
+              "value": "{{username}}"
+            },
+            {
+              "key": "password",
+              "value": "{{password}}"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/prod/oauth/token",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "prod",
+            "oauth",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Vote",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"comment\": \"Buggytestwintervote\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/prod/models/{{carId}}/vote",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "prod",
+            "models",
+            "{{carId}}",
+            "vote"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Check votes number",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Existing vote",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/prod/models/{{carId}}/vote",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "prod",
+            "models",
+            "{{carId}}",
+            "vote"
+          ]
+        },
+        "description": "There is no opportunity to delete the vote"
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": ""
+    },
+    {
+      "key": "carId",
+      "value": ""
+    },
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "username",
+      "value": ""
+    },
+    {
+      "key": "password",
+      "value": ""
+    }
+  ]
+}
