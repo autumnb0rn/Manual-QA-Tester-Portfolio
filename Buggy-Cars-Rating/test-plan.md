@@ -2,12 +2,12 @@
 
 ## 📑 Project Documents
 
-- 📋 [Functional Requirements](./functional-requirements/functional-requirements.md)
-- ✅ [Test Cases](./test-cases)
-- 🐞 [Bug Reports](./bug-reports)
-- ♿ [Non-Functional Defects](./non-functional-defects.md)
-- 🔌 [API Tests](./api-tests)
-- 📊 [Test Summary Report](./test-summary-report.md)
+- 📋 [Functional Requirements](./Functional-Requirements/functional-requirements.md)
+- ✅ [Test Cases](./Test-Cases)
+- 🐞 [Bug Reports](./Bug-Reports)
+- ♿ [Non-Functional Tests](./Non-Functional-Tests.md)
+- 🔌 [API Tests](./Api-Tests)
+- 📊 [Test Summary Report](./Test-Summary-Report.md)
 
 ---
 
