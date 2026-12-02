@@ -6,7 +6,7 @@
 - ✅ [Test Cases](./Test-Cases)
 - 🐞 [Bug Reports](./Bug-Reports)
 - ♿ [Non-Functional Tests](./Non-Functional-Tests.md)
-- 🔌 [API Tests](./Api-Tests)
+- 🔌 [API Tests](./API-Tests)
 - 📊 [Test Summary Report](./Test-Summary-Report.md)
 
 ---
