@@ -1,5 +1,7 @@
 # Functional Requirements: Buggy Cars Rating
 
+[← Back to Test Plan](./Test-Plan.md)
+
 ## Registration
 
 | ID | Requirement |
