@@ -1,5 +1,7 @@
 # Non-Functional Defects: Buggy Cars Rating
 
+[← Back to Test Plan](../Test-Plan.md)
+
 | # | Category | Summary | Environment | WCAG criterion | Severity | Priority | Evidence |
 |---|----------|---------|-------------|----------------|----------|----------|----------|
 | 1 | Performance | Offline: when opening a car page, a loading page is displayed instead of a blank screen with an error message. | https://buggy.justtestit.org/ <br> iPad Pro 13 | – | Minor | Medium | <a href="./Screenshot_1.jpg"><img src="./Screenshot_1.jpg" width="150"></a> |
