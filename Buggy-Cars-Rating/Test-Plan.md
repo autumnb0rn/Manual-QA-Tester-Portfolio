@@ -2,7 +2,7 @@
 
 ## 📑 Project Documents
 
-- 📋 [Functional Requirements](./functional-requirements.md)
+- 📋 [Functional Requirements](../functional-requirements.md)
 - ✅ [Test Cases](./Test-Cases)
 - 🐞 [Bug Reports](./Bug-Reports)
 - ♿ [Non-Functional Tests](./Non-Functional-Tests.md)
