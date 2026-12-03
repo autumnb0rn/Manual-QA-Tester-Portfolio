@@ -39,5 +39,5 @@ My goal is to keep growing in QA and to help teams deliver products that are rel
 
 ## 📂 Projects
 
-- 🚗 [Buggy Cars Rating](./Buggy-Cars-Rating/test-plan.md): manual testing of a web application (Test plan, Requirements, Test cases, Defect reports, Non-functional defects, API Tests, Summary report)
+- 🚗 [Buggy Cars Rating](./Buggy-Cars-Rating/Test-Plan.md): manual testing of a web application (Test plan, Requirements, Test cases, Defect reports, Non-functional tests, API Tests, Summary report)
 
