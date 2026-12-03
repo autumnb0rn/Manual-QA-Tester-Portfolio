@@ -6,8 +6,7 @@ This repository showcases materials from my training projects: test cases, defec
 
 ## 👩‍💻 About Me
 
-I recently finished a course in manual software testing and am now looking for my first position in the field. What defines my approach is analytical thinking, attention to detail, a sense of responsibility, and curiosity.
-
+I recently finished a course in manual software testing, and now I'm looking for my first position in the field. I bring analytical thinking, attention to detail, a sense of responsibility, and curiosity to my work.
 My goal is to keep growing in QA and to help teams deliver products that are reliable, high-quality, and easy for people to use.
 
 ## 🎯 Achievements and Strengths
