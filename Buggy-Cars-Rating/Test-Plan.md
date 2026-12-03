@@ -5,7 +5,7 @@
 - 📋 [Functional Requirements](./Functional-Requirements/functional-requirements.md)
 - ✅ [Test Cases](./Test-Cases)
 - 🐞 [Bug Reports](./Bug-Reports)
-- ♿ [Non-Functional Tests](./Non-Functional-Tests.md)
+- ♿ [Non-Functional Defects](./Non-Functional-Defects/non-functional-defects.md)
 - 🔌 [API Tests](./API-Tests)
 - 📊 [Test Summary Report](./Test-Summary-Report.md)
 
