@@ -40,7 +40,7 @@ Buggy Cars Rating is a web application that allows users to register, log in, vi
 ## 4. Out of Scope
 
 1. Payment functionality – the website does not provide any payment features.
-2. Security testing – penetration testing and attempts to gain unauthorised access to user accounts.
+2. Security testing – checking if user accounts are protected from unauthorised access.
 3. Load and performance testing – evaluation of website loading speed, stability, and behaviour under load.
 4. Personal information management – entering and updating personal information in the user profile is excluded, as testing the core functionality of the website has higher priority.
 
@@ -94,9 +94,9 @@ Buggy Cars Rating is a web application that allows users to register, log in, vi
 
 ## 11. Risks
 
-- Lack of detailed requirements documentation. Users may encounter unexpected system behaviour because not all functionalities and business rules are clearly defined.
+- Lack of detailed requirements documentation. Users may experience unexpected issues because some features and business rules are not clearly defined.
 - Registration functionality risk. Incorrect validation of registration fields may prevent users from successfully creating an account.
-- Voting functionality risk. If voting rules are not implemented correctly, users' votes may not be recorded or may be recorded incorrectly.
-- Untested system behaviour under high load. It is unknown how the website will perform when a large number of users access it simultaneously.
+- Voting risk. If the voting feature does not work correctly, votes may not be saved or may be counted incorrectly.
+- The website has not been tested with many users at the same time, so its performance under high load is unknown.
 - Password recovery limitations. Users may be unable to recover their passwords because the registration form does not include an email address field.
-- Limited testing time. Some defects may remain undetected and only become apparent when users start using the website.
+- Limited testing time. Some defects may be missed during testing and found later by users.
