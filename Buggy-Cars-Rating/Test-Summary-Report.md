@@ -66,8 +66,8 @@
 
 ## 6. Remaining Risks
 
-- Potential security vulnerabilities remain unassessed because security testing was not performed.
-- Since load testing was not performed, it is unknown how the website will behave when a large number of users access it simultaneously.
+- Security issues may remain unknown because security testing was not performed.
+- Load testing was not performed, so it is unknown how the website will work with many users at the same time.
 - Due to limited requirements documentation, some functional scenarios may remain untested.
 - Due to limited testing time, some defects may remain undetected.
 - Unclear password recovery functionality may cause difficulties for users who have forgotten their passwords.
@@ -80,8 +80,8 @@
 
 - The identified defects may negatively affect registration, login, and voting functionality.
 - Unclear system messages may confuse users.
-- The lack of vote withdrawal functionality does not comply with REQ 02.2.
-- Insufficient accessibility may make it difficult for users to interact with the website on mobile devices.
+- Users cannot cancel their votes, which does not meet REQ 02.2.
+- Accessibility issues may make the website difficult to use on mobile devices.
 
 **Release conditions:**
 
