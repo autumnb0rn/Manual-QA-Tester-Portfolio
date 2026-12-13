@@ -34,8 +34,8 @@ My goal is to keep growing in QA and to help teams deliver products that are rel
 ## 📬 Contacts
 
 - 📧 Email: anastasia.seveliova@gmail.com
-- 🔗 LinkedIn: [Anastasija Kairis](www.linkedin.com/in/anastasija-kairis-4082b52b6)
-- 📑 My Resume: drive.google.com/file/d/1RPQL6r8KsayqNjIJhlvTNG_cCMrYvUQ5/view?usp=sharing
+- 🔗 LinkedIn: [Anastasija Kairis](https://www.linkedin.com/in/anastasija-kairis-4082b52b6/)
+- 📑 My Resume: [View CV](https://drive.google.com/file/d/1RPQL6r8KsayqNjIJhlvTNG_cCMrYvUQ5/view?usp=sharing)
 ## 📂 Projects
 
 - 🚗 [Buggy Cars Rating](./Buggy-Cars-Rating/Test-Plan.md): manual testing of a web application (Test plan, Requirements, Test cases, Defect reports, Non-functional tests, API Tests, Summary report)
